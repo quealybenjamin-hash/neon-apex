@@ -1,0 +1,16 @@
+{
+  "name": "neon-apex-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Room server for NEON APEX online racing",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
