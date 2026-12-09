@@ -1,0 +1,12 @@
+# Render blueprint for the NEON APEX online server.
+# Use: Render Dashboard -> New + -> Blueprint -> pick this repository.
+services:
+  - type: web
+    name: neon-apex-online
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
